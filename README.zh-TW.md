@@ -58,6 +58,7 @@ Moirai 不另外收費。生圖和 Session 用的是你自己 Claude 或 ChatGPT
 ## 你的對話還是你的
 
 - Moirai 在你的 Mac 上讀 Session，不會把對話、圖片或檔案傳給我們，也不追蹤使用狀況。
+- 開著的時候，會向我們的伺服器詢問有沒有新版本。更新檔有正式簽章，等你關掉 App 才會換上。
 - 你請 Workspace 做事時，跟平常一樣，是你自己的 Claude Code 或 Codex 把要求送給 Anthropic 或 OpenAI。用 fal.ai 做片段時，圖片和描述會送到 fal.ai。
 - fal.ai 金鑰存在 macOS 鑰匙圈。
 - 清理空間是移到垃圾桶，Moirai 不會自己刪任何東西。

@@ -58,6 +58,7 @@ Moirai adds no charge of its own. Pictures and sessions use your own Claude or C
 ## Your chats stay yours
 
 - Moirai reads your sessions on your Mac. It does not send your chats, pictures or files to us, and it has no usage tracking.
+- While it is open, it asks our server whether a new version exists. Updates are signed, and install only after you quit the app.
 - When you ask a workspace to do something, your own Claude Code or Codex sends that request to Anthropic or OpenAI, as it always does. Clips made with fal.ai send your picture and description to fal.ai.
 - Your fal.ai key is kept in the macOS Keychain.
 - Cleaning up moves sessions to the Trash. Moirai never deletes anything by itself.
