@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Macで無料。Appleシリコン、macOS 12以降。表示は英語と繁体字中国語です。</sub></p>
 
-<p align="center"><b>まだ公開前です。最初のダウンロードは<a href="../../releases">Releases</a>に掲載します。</b></p>
+<p align="center"><b><a href="../../releases/latest/download/Moirai.dmg">Mac版Moiraiをダウンロード</a> · 無料、Appleの署名と公証済み</b></p>
 
 ## あの画像、どこに行った？
 

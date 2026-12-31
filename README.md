@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Free for Mac. Apple silicon, macOS 12 or later. English and Traditional Chinese.</sub></p>
 
-<p align="center"><b>Not released yet. The first download will appear on the <a href="../../releases">Releases</a> page.</b></p>
+<p align="center"><b><a href="../../releases/latest/download/Moirai.dmg">Download Moirai for Mac</a> · free, signed and notarized by Apple</b></p>
 
 ## Where did that picture go?
 

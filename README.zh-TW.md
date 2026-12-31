@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Mac 免費使用。Apple 晶片，macOS 12 以上。介面有英文和繁體中文。</sub></p>
 
-<p align="center"><b>還沒正式推出。第一個下載檔會放在 <a href="../../releases">Releases</a> 頁。</b></p>
+<p align="center"><b><a href="../../releases/latest/download/Moirai.dmg">下載 Mac 版 Moirai</a> · 免費，已通過 Apple 簽章和公證</b></p>
 
 ## 那張圖跑去哪了？
 
